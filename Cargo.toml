@@ -1,0 +1,15 @@
+[package]
+name = "fat32"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+binrw = "0.15.1"
+bitflags = { version = "2.13.0", features = ["serde"] }
+bytemuck = "1.25.0"
+chrono = "0.4.45"
+fat32-raw = "1.0.4"
+hex = "0.4.3"
+itertools = "0.15.0"
+rand = "0.10.2"
+rootcause = "0.13.0"
